@@ -24,9 +24,7 @@ const Ettahri = {
     ],
 
     learning: [
-        "Machine Learning",
-        "Advanced MERN",
-        "DSA",
+        "React Native",
         "System Design"
     ],
 
