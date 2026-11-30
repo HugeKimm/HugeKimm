@@ -162,29 +162,6 @@ const Ettahri = {
 
 <br>
 
-
-## 📋 GitHub Profile Summary
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hugekimm&label=Profile%20views&color=0e75b6&style=flat" alt="hugekimm" />
-</p>
-
-
-<br>
-
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=github&logoColor=white&label=REPOSITORIES&labelColor=181717&color=F43F5E&query=public_repos&url=https://api.github.com/users/sairaj-p-patil"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/github/followers/sairaj-p-patil?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&labelColor=181717&color=38BDF8"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/github/stars/sairaj-p-patil?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=white&label=STARS&labelColor=181717&color=22C55E"/>
-</p>
-
-<p align="center">
-  ⭐ <b>Connect with <a href="https://github.com/Sairaj2033">Ettahri Hakim</a></b> ⭐
-</p>
-
 <p align="center">
   <i>"Turning ideas into intelligent solutions, one commit at a time!"</i> 🚀
 </p>
