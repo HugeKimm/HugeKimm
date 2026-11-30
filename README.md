@@ -11,19 +11,16 @@
 
 
 ```typescript
-const sairaj = {
+const Ettahri = {
     role: "I am an independent frontend developer",
-    location: "France",
+    location: "France, FR",
 
-    building: [
-        "AI & ML Systems",
+   building: [
         "Full Stack Projects"
     ],
 
     learning: [
-        "Machine Learning",
-        "Advanced MERN",
-        "DSA",
+        "React Native",
         "System Design"
     ],
 
