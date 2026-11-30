@@ -43,7 +43,9 @@ const Ettahri = {
 
 <td width="42%" align="center">
 
-<img src="https://64.media.tumblr.com/fe4f5cf2401ff266b34ef82791f11734/7e66e38f766b84c0-8a/s500x750/be2e2aca769f0a671dd8e32d55cae58f12e82460.gif" width="360"/>
+<p align="center">
+  <img src="https://i.pinimg.com/originals/5e/49/ef/5e49ef8382f254864480ce4739b58dbc.gif" width="360"/>
+</p>
 
 </td>
 </tr>
