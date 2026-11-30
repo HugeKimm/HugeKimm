@@ -49,8 +49,6 @@ const Ettahri = {
 </td>
 </tr>
 </table>
----
-
 
 
 ## 🛠️ Tech Arsenal
