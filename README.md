@@ -87,7 +87,6 @@ const Ettahri = {
 
 <br>
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 
 </td>
@@ -102,7 +101,6 @@ const Ettahri = {
 
 <br>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vultr-007BFC?style=for-the-badge&logo=vultr&logoColor=white"/>
 <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white"/>
 
 <br><br>
@@ -136,7 +134,7 @@ const Ettahri = {
 <h3 align="center">🧰 Tools & Workflow</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arch,linux,windows,vscode,postman,npm,git,github,discord&perline=9"/>
+  <img src="https://skillicons.dev/icons?i=arch,linux,windows,vscode,npm,git,github,discord&perline=9"/>
 </p>
 
 <p align="center">
