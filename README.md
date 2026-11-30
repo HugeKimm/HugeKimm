@@ -157,23 +157,11 @@ const sairaj = {
 ## 🌐 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sairaj-patil-631701311">
+  <a href="https://linkedin.com/in/https://www.linkedin.com/in/hakim-ettahri-416914284/"">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-1C1D21?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5" width="170" height="30" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://x.com/sairaj__patil">
-    <img src="https://img.shields.io/badge/X(TWITTER)-FOLLOW-1C1D21?style=for-the-badge&logo=x&logoColor=white&labelColor=000000" width="170" height="30" alt="X" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/sairaj_patill">
-    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-1C1D21?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F" width="170" height="30" alt="Instagram" />
-  </a>
-  &nbsp;
-  <a href="https://discord.gg/CRKJbVM6a">
-    <img src="https://img.shields.io/badge/DISCORD-JOIN-1C1D21?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2" width="170" height="30" alt="Discord" />
-  </a>
-  &nbsp;
-  <a href="mailto:sairajpatil035@gmail.com">
+  <a href="mailto:kimettahri8@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-EMAIL-1C1D21?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" width="170" height="30" alt="Gmail" />
   </a>
 </p>
@@ -207,33 +195,6 @@ const sairaj = {
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sairaj-p-patil&theme=tokyonight"/>
 </p>
 
-## 🏆 GitHub Trophies
-
-
-<p align="center">
-  <a href="https://github.com/Sairaj2033">
-    <img src="https://sairaj2033-github-trophy.vercel.app/?username=sairaj-p-patil&theme=radical&column=7&wantAchieveSuperRank=true&wantMultipleLang=true&wantLongTimeAccount=true&wantNewAccount=true&wantMultipleOrganizations=true" alt="GitHub Trophies" />  </a>
-</p>
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sairaj2033&theme=tokyo-night&hide_border=true&line=00E5FF&point=FFFFFF&area=true&area_color=00E5FF&color=00E5FF&title_color=00E5FF&bg_color=1A1B27"/>
-</p>
-
-
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sairaj2033/Sairaj2033/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sairaj2033/Sairaj2033/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/Sairaj2033/Sairaj2033/output/github-contribution-grid-snake-dark.svg">
-  </picture>
-</p>
-
-
-
-
 ## 📋 GitHub Profile Summary
 
 <p align="center">
@@ -252,7 +213,7 @@ const sairaj = {
 </p>
 
 <p align="center">
-  ⭐ <b>Connect with <a href="https://github.com/Sairaj2033">Sairaj Patil</a></b> ⭐
+  ⭐ <b>Connect with <a href="https://github.com/Sairaj2033">Ettahri Hakim</a></b> ⭐
 </p>
 
 <p align="center">
