@@ -15,7 +15,7 @@
 
 
 ```typescript
-const sairaj = {
+const Ettahri = {
     role: "I am an independent frontend developer",
     location: "France",
 
