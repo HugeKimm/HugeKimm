@@ -165,9 +165,10 @@ const Ettahri = {
 
 ## 📋 GitHub Profile Summary
 
-<p align="center">
-  <img height="32" src="https://komarev.com/ghpvc/?username=Sairaj2033&label=PROFILE+VIEWS&style=for-the-badge&labelColor=181717&color=8B5CF6"/>
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=hugekimm&label=Profile%20views&color=0e75b6&style=flat" alt="hugekimm" />
 </p>
+
 
 <br>
 
