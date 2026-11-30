@@ -4,17 +4,16 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=800&size=24&duration=3500&pause=900&color=f5f3f4&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Full+Stack+MERN+Developer;Building+AI+Powered+Systems;Graphic+Designer;Open+Source+Contributor;Data+Structure+Algorithm;Always+Learning+Something+New;" />
 </p>
 
-## 🎯 About Me
-
 <table>
 <tr>
 <td width="58%" valign="top">
 
 
 
-const Ettahri = {
+```typescript
+const sairaj = {
     role: "I am an independent frontend developer",
-    location: "France, FR",
+    location: "France",
 
     building: [
         "AI & ML Systems",
@@ -22,7 +21,9 @@ const Ettahri = {
     ],
 
     learning: [
-        "React Native",
+        "Machine Learning",
+        "Advanced MERN",
+        "DSA",
         "System Design"
     ],
 
@@ -32,6 +33,7 @@ const Ettahri = {
         database: ["Supabase", "MySQL"]
     }
 };
+```
 
 <br>
 
