@@ -31,6 +31,7 @@ const Ettahri = {
         backend: ["Node.js", "Express"],
         database: ["Supabase", "MySQL"]
     }
+};
 
 <br>
 
