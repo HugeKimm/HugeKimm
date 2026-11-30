@@ -1,5 +1,4 @@
-<img width="100%" src="/assets/Banner.png"/>
-
+![Black Gold Minimalist Elegant Business LinkedIn Banner](https://github.com/user-attachments/assets/e77a7e45-79f6-4272-b3ba-400479b59375)
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=800&size=24&duration=3500&pause=900&color=f5f3f4&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Full+Stack+MERN+Developer;Building+AI+Powered+Systems;Graphic+Designer;Open+Source+Contributor;Data+Structure+Algorithm;Always+Learning+Something+New;" />
