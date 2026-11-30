@@ -168,32 +168,6 @@ const Ettahri = {
 
 <br>
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sairaj-p-patil&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=sairaj-p-patil&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairaj-p-patil&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-
-<!---->
-
-<p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sairaj-p-patil&theme=tokyonight"/>
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sairaj-p-patil&theme=tokyonight"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sairaj-p-patil&theme=tokyonight&utcOffset=5.5"/>
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sairaj-p-patil&theme=tokyonight"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sairaj-p-patil&theme=tokyonight"/>
-</p>
 
 ## 📋 GitHub Profile Summary
 
@@ -229,12 +203,6 @@ const Ettahri = {
   <i><b>I love connecting with different people so if you want to say hi, I'll be happy to meet you! 😊<b></i>
 </p>
 
-
-
-
-
-
-
 <p align="center">
   <img
     width="100%"
@@ -244,8 +212,4 @@ const Ettahri = {
 
 
 
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Sairaj2033/Sairaj2033/main/assets/Open to Collaboration_20260712_014150_0000.png"/>
-</p>
 
