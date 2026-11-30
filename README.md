@@ -10,18 +10,43 @@
 <tr>
 <td width="58%" valign="top">
 
-```typescript
+
+
 const Ettahri = {
-  role: "Independent Frontend Developer",
-  location: "France, FR",
-  building: ["AI & ML Systems", "Full Stack Projects"],
-  learning: ["React Native", "System Design"],
-  tech: {
-    frontend: ["React", "Next.js", "Tailwind"],
-    backend: ["Node.js", "Express"],
-    database: ["Supabase", "MySQL"]
-  }
+    role: "I am an independent frontend developer",
+    location: "France, FR",
+
+    building: [
+        "AI & ML Systems",
+        "Full Stack Projects"
+    ],
+
+    learning: [
+        "React Native",
+        "System Design"
+    ],
+
+    tech: {
+        frontend: ["React", "Next.js", "Tailwind"],
+        backend: ["Node.js", "Express"],
+        database: ["Supabase", "MySQL"]
+    }
 };
+
+
+<br>
+
+<br>
+
+</td>
+
+<td width="42%" align="center" valign="middle">
+
+<img src="https://i.pinimg.com/originals/5e/49/ef/5e49ef8382f254864480ce4739b58dbc.gif" width="360"/>
+
+</td>
+</tr>
+</table>
 
 ## 🛠️ Tech Arsenal
 
