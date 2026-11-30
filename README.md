@@ -38,14 +38,13 @@ const Ettahri = {
 
 <br>
 
+<br>
 
 </td>
 
-<td width="42%" align="center">
+<td width="42%" align="center" valign="middle">
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/5e/49/ef/5e49ef8382f254864480ce4739b58dbc.gif" width="360"/>
-</p>
+<img src="https://i.pinimg.com/originals/5e/49/ef/5e49ef8382f254864480ce4739b58dbc.gif" width="360"/>
 
 </td>
 </tr>
