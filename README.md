@@ -16,7 +16,7 @@
 ```typescript
 const Ettahri = {
     role: "I am an independent frontend developer",
-    location: "France",
+    location: "France, FR",
 
     building: [
         "AI & ML Systems",
