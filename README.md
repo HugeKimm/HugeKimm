@@ -33,7 +33,7 @@
 </td>
 
 <td width="42%" valign="top" align="center">
-<img src="https://i.pinimg.com/originals/5e/49/ef/5e49ef8382f254864480ce4739b58dbc.gif" width="100%" />
+<img src="https://i.pinimg.com/originals/5e/49/ef/5e49ef8382f254864480ce4739b58dbc.gif" width="280" />
 </td>
 </tr>
 </table>
