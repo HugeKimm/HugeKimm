@@ -10,8 +10,8 @@
 <tr>
 <td width="58%" valign="top">
 
-<pre><code>const Ettahri = 
-  {
+<pre><code>const Ettahri ={
+  
     role: "I am an independent frontend developer",
     location: "France, FR",
 
