@@ -1,21 +1,20 @@
 ![Black Gold Minimalist Elegant Business LinkedIn Banner](https://github.com/user-attachments/assets/e77a7e45-79f6-4272-b3ba-400479b59375)
 
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=800&size=24&duration=3500&pause=900&color=f5f3f4&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Full+Stack+MERN+Developer;Building+AI+Powered+Systems;Graphic+Designer;Open+Source+Contributor;Data+Structure+Algorithm;Always+Learning+Something+New;" />
 </p>
 
 <table>
-<tr>
-<td width="58%" valign="top">
-
-
+  <tr>
+    <td width="58%" valign="top">
 
 ```typescript
 const Ettahri = {
     role: "I am an independent frontend developer",
     location: "France, FR",
 
-   building: [
+    building: [
         "Full Stack Projects"
     ],
 
@@ -32,19 +31,14 @@ const Ettahri = {
 };
 ```
 
-<br>
+    </td>
 
-<br>
-
-</td>
-
-<td width="42%" align="center" valign="middle">
-
-<img src="https://i.pinimg.com/originals/5e/49/ef/5e49ef8382f254864480ce4739b58dbc.gif" width="360"/>
-
-</td>
-</tr>
+    <td width="42%" valign="top" align="center">
+      <img src="https://i.pinimg.com/originals/5e/49/ef/5e49ef8382f254864480ce4739b58dbc.gif" width="360" />
+    </td>
+  </tr>
 </table>
+
 
 ## 🛠️ Tech Arsenal
 
