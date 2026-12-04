@@ -2,16 +2,11 @@
 
 
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=800&size=24&duration=3500&pause=900&color=f5f3f4&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Full+Stack+MERN+Developer;Building+AI+Powered+Systems;Graphic+Designer;Open+Source+Contributor;Data+Structure+Algorithm;Always+Learning+Something+New;" />
-</p>
-
 <table width="100%">
 <tr>
 <td width="58%" valign="top">
 
-<pre><code>const Ettahri ={
-  
+<pre><code>const Ettahri = {
     role: "I am an independent frontend developer",
     location: "France, FR",
 
@@ -34,11 +29,10 @@
 </td>
 
 <td width="42%" valign="top" align="center">
-<img src="https://i.pinimg.com/originals/5e/49/ef/5e49ef8382f254864480ce4739b58dbc.gif" width="280" />
+<img src="https://i.pinimg.com/originals/5e/49/ef/5e49ef8382f254864480ce4739b58dbc.gif" width="100%" />
 </td>
 </tr>
 </table>
-
 
 
 ## 🛠️ Tech Arsenal
