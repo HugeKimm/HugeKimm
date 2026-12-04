@@ -7,6 +7,9 @@
 <td width="58%" valign="top">
 
 <pre><code>const Ettahri = {
+
+
+    
     role: "I am an independent frontend developer",
     location: "France, FR",
 
@@ -24,6 +27,9 @@
         backend: ["Node.js", "Express"],
         database: ["Supabase", "MySQL"]
     }
+
+
+    
 };</code></pre>
 
 </td>
