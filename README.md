@@ -8,6 +8,7 @@
 
 <pre><code>const Ettahri = {
 
+    
 
     role: "I am an independent frontend developer",
     location: "France, FR",
@@ -28,6 +29,7 @@
     }
 
 
+    
 };</code></pre>
 
 </td>
